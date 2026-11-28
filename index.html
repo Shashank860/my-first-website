@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Vijaychandra Hospital, Mansanpally X Road, Maheshwaram Mandal, Ranga Reddy District." name="description"/>
+<title>Vijaychandra Hospital</title>
+<style>
+:root{--navy:#12345a;--blue:#1769aa;--teal:#159b8e;--pale:#eef7fb;--ink:#203044;--muted:#627488;--line:#dce7ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f8fbfd}
+.top{background:var(--navy);color:white;padding:9px 5%;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px}
+header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 5%;gap:18px;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #12345a12}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:800;font-size:20px}.brand img{width:72px;height:58px;object-fit:contain}.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:20px;align-items:center;font-size:14px}nav a{text-decoration:none;color:var(--ink)}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;border:0;border-radius:8px;padding:12px 17px;font-weight:700;cursor:pointer}
+.hero{padding:58px 5%;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;background:linear-gradient(120deg,#e9f5fb,#f7fcfd)}
+.kicker{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);font-weight:800}
+h1{font-size:clamp(35px,5vw,57px);line-height:1.06;color:var(--navy);margin:14px 0}h2{font-size:30px;color:var(--navy);margin:0 0 10px}h3{color:var(--navy)}
+p{line-height:1.65}.muted{color:var(--muted)}.hero-img{width:100%;border-radius:18px;box-shadow:0 12px 32px #12345a22}
+.section{padding:55px 5%}.intro{max-width:760px;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile,.doctor{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 5px 18px #173a5608}
+.tile .ico{font-size:30px}.tile h3{margin:12px 0 5px}.tile p{font-size:14px;color:var(--muted);margin:0}
+.doctor{text-align:center}.doctor img{width:100%;height:245px;object-fit:cover;object-position:top;border-radius:10px;background:var(--pale)}.doctor h3{margin:13px 0 5px}.doctor .qual{font-size:13px;color:var(--muted);line-height:1.55}.doctor .speciality{color:var(--teal);font-weight:700;font-size:13px}
+.pill{display:inline-block;background:#e8f6f3;color:#08786f;border-radius:30px;padding:6px 10px;font-size:12px;font-weight:700;margin:4px}
+.services{display:flex;gap:10px;flex-wrap:wrap}.service{background:#fff;border:1px solid var(--line);border-radius:30px;padding:11px 15px;font-size:14px}
+.address{background:#edf6fb;border-radius:15px;padding:22px}.contact{background:var(--navy);color:#fff;padding:35px 5%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact p{color:#dce9f3}
+footer{padding:18px 5%;text-align:center;font-size:12px;color:var(--muted)}
+@media(max-width:760px){header{align-items:flex-start}nav{display:none}.hero{grid-template-columns:1fr;padding-top:38px}.grid{grid-template-columns:1fr}.doctor img{height:300px}}
+</style>
+<link href="images/hospital-logo.jpg" rel="icon"/></head>
+<body>
+<div class="top"><span>📍 Mansanpally 'X' Road, Maheshwaram Mandal, Ranga Reddy District</span><span>☎ Contact number to be added</span></div>
+<header>
+<div class="brand"><img alt="Vijaychandra Hospital logo" src="images/hospital-logo.jpg"/><div>VIJAYCHANDRA HOSPITAL<small>Serve Mankind Preserve Humanity</small></div></div>
+<nav><a href="#about">About</a><a href="#departments">Departments</a><a href="#doctors">Doctors</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Contact us</a>
+</header>
+<section class="hero">
+<div><div class="kicker">Care • Compassion • Commitment</div><h1>Serving mankind. Preserving humanity.</h1>
+<p class="muted">Welcome to Vijaychandra Hospital. We are committed to providing accessible healthcare with a focus on patient care and well-being.</p>
+<a class="btn" href="#doctors">Meet our doctors</a> <a class="btn" href="#services" style="background:#e4f1f8;color:#1769aa">Our services</a>
+<p><span class="pill">24/7 Service</span><span class="pill">24/7 Pharmacy</span></p></div>
+<img alt="Vijaychandra Hospital building" class="hero-img" src="images/hospital-building.jpg"/>
+</section>
+<section class="section" id="about"><div class="intro"><h2>About Vijaychandra Hospital</h2><p class="muted">Vijaychandra Hospital is located at Mansanpally 'X' Road, Maheshwaram Mandal, Ranga Reddy District. Our hospital poster lists Obstetrics &amp; Gynaecology, General Medicine and Pediatrics, along with diagnostic services.</p></div>
+<div class="grid"><div class="tile"><div class="ico">🏥</div><h3>Patient care</h3><p>Healthcare services with a focus on serving patients and families.</p></div><div class="tile"><div class="ico">🕒</div><h3>24/7 service</h3><p>24-hour service and pharmacy as advertised by the hospital.</p></div><div class="tile"><div class="ico">🩺</div><h3>Medical team</h3><p>Meet the doctors and view their listed qualifications and specialties.</p></div></div></section>
+<section class="section" id="departments"><h2>Departments</h2><p class="muted">Departments listed in the hospital's inauguration poster.</p><div class="grid"><div class="tile"><div class="ico">🤰</div><h3>Obstetrics &amp; Gynaecology</h3><p>Department information and appointments: contact the hospital.</p></div><div class="tile"><div class="ico">🩺</div><h3>General Medicine</h3><p>Department information and appointments: contact the hospital.</p></div><div class="tile"><div class="ico">👶</div><h3>Pediatrics</h3><p>Department information and appointments: contact the hospital.</p></div></div></section>
+<section class="section" id="doctors"><h2>Our Doctors</h2><p class="muted">Doctor names and credentials are reproduced from the hospital poster.</p><div class="grid">
+<div class="doctor"><img alt="Dr. Kora Sravanthi" src="images/dr-sravanthi.png"/><h3>Dr. Kora Sravanthi</h3><div class="speciality">Obstetrician &amp; Gynaecologist · Infertility Specialist</div><p class="qual">MBBS (KMC) – Gold Medal<br/>MS (Gandhi) – Gold Medal<br/>DNB</p></div>
+<div class="doctor"><img alt="Dr. Bojjam Praveen Kumar" src="images/dr-praveen.png"/><h3>Dr. Bojjam Praveen Kumar</h3><div class="speciality">General Medicine · Clinical Cardiology</div><p class="qual">MBBS &amp; MD General Medicine (KMC)<br/>FICC – Fellowship in Clinical Cardiology<br/>AICC – Advanced in Clinical Cardiology</p></div>
+<div class="doctor"><div style="font-size:70px;padding:60px 0 30px;background:#eef7fb;border-radius:10px">👩‍⚕️</div><h3>Pediatrics Department</h3><div class="speciality">Doctor details to be added</div><p class="qual">Contact the hospital for current doctor availability and consultation timings.</p></div>
+</div></section>
+<section class="section" id="services"><h2>Facilities &amp; Services</h2><p class="muted">Services listed in the hospital's poster.</p><div class="services"><span class="service">ECG</span><span class="service">2D Echo</span><span class="service">Ultrasound</span><span class="service">All Blood Tests</span><span class="service">Urine Test</span><span class="service">X-Ray</span><span class="service">24/7 Service</span><span class="service">24/7 Pharmacy</span></div></section>
+<section class="section"><div class="address"><h2>Visit Vijaychandra Hospital</h2><p>📍 Mansanpally 'X' Road,<br/>Maheshwaram Mandal,<br/>Ranga Reddy District, Telangana, India</p><p class="muted">Phone number and map link will be added after confirmation.</p></div></section>
+<section class="contact" id="contact"><div><h2 style="color:white">Contact Vijaychandra Hospital</h2><p>Address: Mansanpally 'X' Road, Maheshwaram Mandal, Ranga Reddy District, Telangana, India</p><p>Phone: To be added</p></div><div><p>For appointments and enquiries, please contact the hospital.</p><span class="pill">24/7 Service &amp; Pharmacy</span></div></section>
+<footer>© <span id="year"></span> Vijaychandra Hospital · Serve Mankind Preserve Humanity</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
